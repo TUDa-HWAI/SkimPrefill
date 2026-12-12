@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper below."
+title: "SkimPrefill"
+abstract: "Code of the paper Let a Small Model Read First: Faster Prefill for Long Interleaved Image-Text Inputs (code coming soon)."
+authors: &authors
+  - family-names: "Lin"
+    given-names: "Xiaolin"
+    affiliation: "Technische Universität Darmstadt"
+  - family-names: "Wu"
+    given-names: "Kai-Chiang"
+    affiliation: "National Yang Ming Chiao Tung University"
+  - family-names: "Li"
+    given-names: "Bing"
+    affiliation: "TU Ilmenau"
+  - family-names: "Zhang"
+    given-names: "Grace Li"
+    affiliation: "Technische Universität Darmstadt"
+repository-code: "https://github.com/TUDa-HWAI/SkimPrefill"
+url: "https://tuda-hwai.github.io/projects/SkimPrefill/"
+preferred-citation:
+  type: article
+  title: "Let a Small Model Read First: Faster Prefill for Long Interleaved Image-Text Inputs"
+  authors: *authors
+  year: 2026
+  journal: "arXiv preprint arXiv:2611.24431"
+  doi: "10.48550/arXiv.2611.24431"
+  url: "https://arxiv.org/abs/2611.24431"
